@@ -1,0 +1,6 @@
+@font-face{font-family:Nichrome;src:url(telas/landing/MDNichromeTest-Dark.woff)}
+body{overflow:hidden}#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#ff5400;transform-origin:0 0}
+#fundo{position:absolute;left:-826px;top:0;width:2732px;height:1920px}#fundo img{width:100%;height:100%;display:block;overflow:visible}
+#folha{left:0;top:0;box-shadow:none}#pagina{height:4960px}#pagina svg,#pagina canvas{position:absolute;overflow:visible}
+#heroi{background:linear-gradient(180deg,#fae3e2 73%,#f7eee7);isolation:isolate;overflow:hidden}#heroi canvas{mix-blend-mode:darken}
+.pedaco{position:absolute;overflow:hidden}.pedaco>div{position:absolute;inset:0;overflow:hidden}.pedaco img{position:absolute}

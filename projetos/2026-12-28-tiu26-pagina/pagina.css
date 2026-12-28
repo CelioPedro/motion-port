@@ -1,0 +1,8 @@
+*{margin:0;box-sizing:border-box}body{background:#333;-webkit-font-smoothing:antialiased}
+#quadro{position:relative;width:1080px;height:1440px;overflow:hidden;background:#ff5400}
+#quadro.escuro{background:#0b0b0b}#quadro.rosa{background:#ffb894}
+#folha{position:absolute;transform-origin:0 0;box-shadow:0 110px 240px rgba(70,15,0,.42)}
+#pagina{position:relative;width:1440px;overflow:hidden;background:#f7eee7}#pagina img,#pagina .bloco{position:absolute}
+.rodape{background:#ff5400;overflow:hidden}
+/* as alças do rodapé do site, ampliadas, no fundo do post */
+#quadro:not(.escuro):not(.rosa)::before{content:"";position:absolute;inset:0;background:url(telas/footer-texture.svg) 50% 50%/2732px auto}
