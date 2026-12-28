@@ -1,0 +1,15 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:Nichrome;src:url(../2026-12-28-tiu26-pagina/telas/landing/MDNichromeTest-Dark.woff)}
+*{margin:0;box-sizing:border-box}body{background:#333;-webkit-font-smoothing:antialiased}
+#faixa{position:relative;width:6480px;height:1440px;overflow:hidden;background:#fae4e0;color:#0a0a0a}
+#atras,#chao,#frente{position:absolute;inset:0}#faixa img,#faixa svg.fita{position:absolute}
+section{position:absolute;top:0;width:1080px;height:1440px}
+h1{position:absolute;left:80px;top:84px;font:900 108px/1.02 Satoshi;letter-spacing:-.045em;white-space:nowrap}
+.cel{position:absolute;border-radius:76px 76px 0 0;border:14px solid #0a0a0a;overflow:hidden;background:#f7eee7}.cel img{left:0;top:0;width:100%}
+.painel{position:absolute;border-radius:40px;overflow:hidden;background:#f7eee7;box-shadow:0 26px 70px rgba(120,40,10,.18)}.painel img{left:0;top:0;width:100%}
+.carta{border-radius:20px}
+.chama{position:absolute;left:80px;top:334px;font:500 46px/1.2 Satoshi}
+.bot{position:absolute;left:80px;top:478px;height:112px;border-radius:60px;background:#0a0a0a;color:#fff;font:500 40px Satoshi;display:flex;align-items:center;gap:32px;padding:0 16px 0 44px}.bot svg{width:80px;height:80px;padding:20px;border-radius:50%;background:#ff5400;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nota{position:absolute;left:80px;top:640px;font:500 26px/1.4 "JetBrains Mono"}

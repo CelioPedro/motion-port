@@ -1,0 +1,122 @@
+{
+ "laranja-cor": {
+  "w": 474,
+  "h": 344,
+  "pe": 330
+ },
+ "homem-cor": {
+  "w": 544,
+  "h": 1002,
+  "pe": 988
+ },
+ "mulher-cor": {
+  "w": 745,
+  "h": 1034,
+  "pe": 1020
+ },
+ "preto-cor": {
+  "w": 396,
+  "h": 363,
+  "pe": 349
+ },
+ "laranja-chama": {
+  "w": 423,
+  "h": 341,
+  "pe": 327
+ },
+ "homem-chama": {
+  "w": 674,
+  "h": 998,
+  "pe": 981
+ },
+ "mulher-chama": {
+  "w": 600,
+  "h": 1009,
+  "pe": 995
+ },
+ "preto-chama": {
+  "w": 476,
+  "h": 336,
+  "pe": 322
+ },
+ "laranja-lapis": {
+  "w": 421,
+  "h": 334,
+  "pe": 320
+ },
+ "homem-lapis": {
+  "w": 510,
+  "h": 1018,
+  "pe": 1004
+ },
+ "mulher-lapis": {
+  "w": 505,
+  "h": 1035,
+  "pe": 1020
+ },
+ "preto-lapis": {
+  "w": 467,
+  "h": 346,
+  "pe": 329
+ },
+ "laranja-traco": {
+  "w": 492,
+  "h": 318,
+  "pe": 302
+ },
+ "homem-traco": {
+  "w": 615,
+  "h": 983,
+  "pe": 966
+ },
+ "mulher-traco": {
+  "w": 768,
+  "h": 1031,
+  "pe": 1013
+ },
+ "preto-traco": {
+  "w": 465,
+  "h": 325,
+  "pe": 311
+ },
+ "laranja-papel": {
+  "w": 411,
+  "h": 347,
+  "pe": 333
+ },
+ "homem-papel": {
+  "w": 567,
+  "h": 1008,
+  "pe": 991
+ },
+ "mulher-papel": {
+  "w": 600,
+  "h": 1016,
+  "pe": 1002
+ },
+ "preto-papel": {
+  "w": 482,
+  "h": 346,
+  "pe": 332
+ },
+ "laranja-papel2": {
+  "w": 494,
+  "h": 324,
+  "pe": 308
+ },
+ "homem-papel2": {
+  "w": 578,
+  "h": 984,
+  "pe": 968
+ },
+ "mulher-papel2": {
+  "w": 597,
+  "h": 1016,
+  "pe": 1002
+ },
+ "preto-papel2": {
+  "w": 445,
+  "h": 330,
+  "pe": 316
+ }
+}
