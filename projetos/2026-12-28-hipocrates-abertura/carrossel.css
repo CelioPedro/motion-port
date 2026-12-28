@@ -1,0 +1,21 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#333;-webkit-font-smoothing:antialiased}
+#faixa{position:relative;width:6480px;height:1440px;overflow:hidden;color:#ededed}
+.fundo{position:absolute;top:0;height:1440px}.escuro{left:0;width:2160px;background:#050505}.claro{left:2160px;width:4320px;background:#ececef}
+.luz{position:absolute;background:radial-gradient(closest-side,rgba(18,84,200,.5),transparent);clip-path:none}.luz.fraca{background:radial-gradient(closest-side,rgba(20,140,160,.3),transparent)}
+.brilho{position:absolute;width:1300px;height:1300px;background:radial-gradient(closest-side,rgba(60,190,255,.3),transparent)}
+.recorte{position:absolute;top:0;height:1440px;overflow:hidden}.noite{left:0;width:2160px}.dia{left:2160px;width:4320px}.recorte img{position:absolute}
+section{position:absolute;top:0;width:1080px;height:1440px;overflow:hidden}.c{color:#0a0a0c}
+h1{position:absolute;left:86px;font:900 100px/1.04 Satoshi;letter-spacing:-.04em;white-space:nowrap}
+.marca{position:absolute;right:86px;top:62px;display:flex;align-items:center;gap:16px;font:500 34px Satoshi}.marca img{width:44px;height:44px;object-fit:contain;filter:invert(1)}
+.busto{position:absolute;isolation:isolate}.busto img{display:block;width:100%}.busto i{position:absolute;inset:0}
+.peca{position:absolute}
+.painel{position:absolute;left:86px;top:86px;width:908px;background:#fff;border-radius:60px;box-shadow:0 34px 100px rgba(20,40,80,.16);overflow:hidden;font-family:Inter,sans-serif}
+.topo{padding:36px 48px 30px;border-bottom:2px solid rgba(0,0,0,.06)}.topo h3{font-size:40px;font-weight:600}.topo p{font-size:26px;color:#74747c;margin-top:4px}
+.hora{display:flex;gap:40px;align-items:center;height:108px;padding:0 48px;font-size:35px;color:#74747c;border-bottom:2px solid rgba(0,0,0,.06)}.hora b{font-weight:700}.hora.on{background:#1a8aff;color:#fff}
+.ficha{margin:28px;padding:6px 40px;border:2px solid rgba(0,0,0,.06);border-radius:44px}.ficha div{display:flex;justify-content:space-between;align-items:center;height:112px;border-top:2px solid rgba(0,0,0,.06)}.ficha div:first-child{border:0}.ficha span{font-size:34px;color:#74747c}.ficha b{font:900 50px Satoshi;letter-spacing:-.02em}
+.chama{position:absolute;left:86px;top:356px;font:500 46px/1.2 Satoshi;color:#2b2b30}
+.bot{position:absolute;left:86px;top:500px;height:112px;border-radius:60px;background:#0a0a0c;color:#fff;font:500 40px Satoshi;display:flex;align-items:center;gap:36px;padding:0 16px 0 44px}.bot svg{width:80px;height:80px;padding:20px;border-radius:50%;background:#fff;fill:none;stroke:#0a0a0c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nota{position:absolute;left:86px;bottom:86px;font:500 26px/1.4 "JetBrains Mono";color:#74747c}
