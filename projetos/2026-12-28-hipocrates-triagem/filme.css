@@ -1,0 +1,7 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0}
+body{background:#050505;overflow:hidden}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0}
+#tudo{display:block}
