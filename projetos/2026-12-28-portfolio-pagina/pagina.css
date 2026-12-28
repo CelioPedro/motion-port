@@ -1,0 +1,10 @@
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#333;-webkit-font-smoothing:antialiased}
+#quadro{position:relative;width:1080px;height:1440px;overflow:hidden;background:#ededed}
+#quadro .grade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,11,.05) 1px,transparent 1px) 0 0/108px 108px,linear-gradient(rgba(11,11,11,.05) 1px,transparent 1px) 0 0/108px 108px}
+#folha{position:absolute;transform-origin:0 0;box-shadow:0 110px 240px rgba(11,11,11,.28)}
+#pagina{position:relative;width:1440px;overflow:hidden;background:#0d0d0d}#pagina img,#pagina .bloco{position:absolute}
+.claro{background:#ededed}.sobe{box-shadow:0 -40px 90px rgba(0,0,0,.45)}
+.mock{overflow:hidden;background:#17171b}.mock img{width:100%;left:0;top:0}
+#moldura{position:absolute;border:1.5px solid #0b0b0b}#moldura i{position:absolute;width:13px;height:13px;background:#ededed;border:1.5px solid #0b0b0b}
+#moldura span{position:absolute;left:50%;top:100%;transform:translate(-50%,13px);background:#0b0b0b;color:#ededed;font:500 17px/1 "JetBrains Mono";padding:8px 12px;white-space:nowrap}

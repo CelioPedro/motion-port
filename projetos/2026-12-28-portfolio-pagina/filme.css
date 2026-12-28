@@ -1,0 +1,5 @@
+body{overflow:hidden}#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#141414;transform-origin:0 0}
+#luz{position:absolute;inset:0;background:#ededed}#luz .grade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,11,.05) 1px,transparent 1px) 0 0/108px 108px,linear-gradient(rgba(11,11,11,.05) 1px,transparent 1px) 0 24px/108px 108px}
+#folha{left:0;top:0;box-shadow:none}#pagina{height:4215px;background:#141414}#pagina canvas{position:absolute}
+.pedaco{position:absolute;overflow:hidden}.pedaco>div{position:absolute;inset:0;overflow:hidden}.pedaco img{position:absolute}
+#moldura{opacity:0}

@@ -1,0 +1,8 @@
+// Mede letras e palavras dos títulos no site, em px a partir da caixa da peça → telas/letras.json
+import { join } from "node:path"; import { homedir } from "node:os"; import { pathToFileURL } from "node:url"; import { writeFileSync } from "node:fs";
+const { chromium } = await import(pathToFileURL(process.env.PW_MODULE || join(homedir(), ".claude/skills/reanimate/scripts/node_modules/playwright/index.mjs")).href);
+const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1440, height: 900 } }); await p.route(/googletagmanager|google-analytics/, (r: any) => r.abort()); await p.goto("https://celiopedro.is-a.dev/?nointro", { waitUntil: "load" }); await p.waitForTimeout(3000); const out: any = {};
+for (const [n, s, i, d] of [["projetos", ".work-head .sec-title", ".split-ch,.sq", -100], ["contato", ".ct-title", ".split-ch,.sq", 0], ["manifesto", ".mf-text", ".mf-w", 1080]] as any) {
+  await p.evaluate(([s, d, n]: any) => scrollTo({ top: n === "manifesto" ? document.querySelector("#manifesto")!.getBoundingClientRect().top + scrollY + d : document.querySelector(s)!.getBoundingClientRect().top + scrollY - 300, behavior: "instant" as any }), [s, d, n]); await p.waitForTimeout(3500);
+  out[n] = await p.evaluate(([s, i]: any) => { const c = document.querySelector(s)!.getBoundingClientRect(); return [...document.querySelector(s)!.querySelectorAll(i)].map((e: any) => { const r = e.getBoundingClientRect(); return { t: e.textContent, x: +(r.x - c.x).toFixed(1), y: +(r.y - c.y).toFixed(1), w: +r.width.toFixed(1), h: +r.height.toFixed(1) }; }); }, [s, i]); }
+writeFileSync(join(import.meta.dir, "telas/letras.json"), JSON.stringify(out)); await b.close(); for (const k in out) console.log(k, out[k].length, JSON.stringify(out[k].slice(0, 3)));
