@@ -1,0 +1,12 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#333;width:4440px;display:grid;grid-template-columns:repeat(4,1080px);gap:40px;-webkit-font-smoothing:antialiased}
+.q{position:relative;width:1080px;height:1920px;overflow:hidden;background:#161616;color:#ededed;font:900 150px/.92 Satoshi;letter-spacing:-.035em}
+.q *{position:absolute}.claro{background:#ededed;color:#0b0b0b}.cheio{inset:0}
+.sil{-webkit-mask:url(telas/silhueta.png) 0 0/100% 100% no-repeat;background:#ededed}
+.t{white-space:nowrap}.mono{font:500 24px/1 "JetBrains Mono";letter-spacing:.04em;white-space:nowrap}
+.caixa{border:2px solid currentColor}.caixa>i{width:16px;height:16px;border:2px solid currentColor;background:var(--f,#161616)}
+.caixa>i:nth-of-type(1){left:-9px;top:-9px}.caixa>i:nth-of-type(2){right:-9px;top:-9px}.caixa>i:nth-of-type(3){left:-9px;bottom:-9px}.caixa>i:nth-of-type(4){right:-9px;bottom:-9px}
+.etq{background:#ededed;color:#0b0b0b;padding:12px 16px}.claro .etq{background:#0b0b0b;color:#ededed}
+.foto{overflow:hidden}.foto img{max-width:none}
+.q:not(.claro) .med{background:#0b0b0b;color:#ededed}

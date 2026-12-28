@@ -1,0 +1,12 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#333;overflow:hidden;-webkit-font-smoothing:antialiased}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#161616;transform-origin:0 0;font:900 150px/.92 Satoshi;letter-spacing:-.035em;color:#ededed}
+#filme div,#filme img,#filme i{position:absolute}.cheio{inset:0}
+.linha{white-space:nowrap;clip-path:inset(-.26em -1em -.17em -1em);height:.92em}.linha>div{top:0;white-space:pre}
+.sil{-webkit-mask:url(telas/silhueta.png) 0 0/100% 100% no-repeat;background:#ededed}
+.mono{font:500 24px/1 "JetBrains Mono";letter-spacing:.04em;white-space:nowrap}.etq{padding:12px 16px}
+.caixa{border:2px solid #ededed}.caixa i{width:16px;height:16px;border:2px solid #ededed;background:#161616}
+.caixa i:nth-of-type(1){left:-9px;top:-9px}.caixa i:nth-of-type(2){right:-9px;top:-9px}.caixa i:nth-of-type(3){left:-9px;bottom:-9px}.caixa i:nth-of-type(4){right:-9px;bottom:-9px}
+/* a moldura inverte com o que está embaixo, como o texto: aparece no claro e no escuro */
+#moldura{mix-blend-mode:difference}#moldura i{background:#ededed}
