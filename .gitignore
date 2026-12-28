@@ -1,0 +1,13 @@
+node_modules/
+# vídeo, áudio e quadros ficam fora do git
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.glb
+quadros/
+render/
+*.log
+Thumbs.db
+**/telas/landing/
