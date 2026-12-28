@@ -1,0 +1,57 @@
+// Captura as telas reais do app TIU 26 rodando em localhost:5228, com o relógio do navegador fixo às 23h04.
+// Uso: bun capturar.ts   (o app precisa estar no ar: npm run dev em TiuTiu/app)
+import { join } from "node:path";
+import { homedir } from "node:os";
+import { pathToFileURL } from "node:url";
+import { writeFileSync } from "node:fs";
+const PW = process.env.PW_MODULE || join(homedir(), ".claude/skills/reanimate/scripts/node_modules/playwright/index.mjs");
+const { chromium } = await import(pathToFileURL(PW).href);
+const URL_APP = "http://localhost:5228", OUT = join(import.meta.dir, "telas");
+const b = await chromium.launch();
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, timezoneId: "America/Sao_Paulo", locale: "pt-BR", reducedMotion: "reduce" });
+const alvos: Record<string, any> = {};
+const p = await ctx.newPage();
+await p.clock.setFixedTime(new Date("2026-12-28T23:04:00-03:00"));
+const foto = async (n: string, alvo?: any, pg = p) => {
+  await pg.waitForTimeout(500);
+  if (alvo) alvos[n] = await alvo.boundingBox();
+  await pg.screenshot({ path: join(OUT, n + ".png") });
+};
+await p.goto(URL_APP + "/entrar");
+await p.locator(".atalho", { hasText: "Mariana" }).click();
+await p.waitForURL("**/app");
+await foto("0-inicio");
+await p.goto(URL_APP + "/app/agendar");
+const banho = p.locator("button.servico").filter({ has: p.locator("strong", { hasText: /^Banho$/ }) });
+await banho.waitFor();
+await foto("1-servico", banho);
+await banho.click();
+await p.locator(".horario").first().waitFor();
+const h = p.locator(".horario", { hasText: "10:00" }).first();
+console.log("horários:", await p.locator(".horario").allInnerTexts(), "dia:", await p.locator(".dia.marcado").innerText());
+await foto("2-horario", h);
+await h.click();
+const cont = p.getByRole("button", { name: "Continuar" });
+await foto("3-horario-marcado", cont);
+await cont.click();
+const conf = p.getByRole("button", { name: "Confirmar agendamento" });
+await foto("4-revisao", conf);
+await conf.click();
+await p.locator(".selo-sucesso").waitFor();
+await foto("5-pronto");
+await p.goto(URL_APP + "/app/whatsapp");
+await p.locator(".bolha").first().waitFor();
+await foto("6-whatsapp", p.locator(".bolha").last());
+// a recepção, no computador, com o mesmo banco
+const d = await ctx.newPage();
+await d.clock.setFixedTime(new Date("2026-12-29T07:58:00-03:00"));
+await d.setViewportSize({ width: 1440, height: 900 });
+await d.goto(URL_APP + "/app/perfil");
+await d.evaluate(() => { for (const k of Object.keys(localStorage)) if (/sess/i.test(k)) localStorage.removeItem(k); });
+await d.goto(URL_APP + "/entrar");
+await d.locator(".atalho", { hasText: "Bia" }).click();
+await d.waitForURL("**/equipe");
+await foto("7-equipe", d.getByText("Thor").first(), d);
+writeFileSync(join(OUT, "alvos.json"), JSON.stringify(alvos, null, 1));
+console.log(alvos);
+await b.close();

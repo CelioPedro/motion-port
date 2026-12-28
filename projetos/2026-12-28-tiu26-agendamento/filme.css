@@ -1,0 +1,32 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{background:#050505;overflow:hidden}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050505;color:#ededed;font-family:Satoshi;font-weight:900;transform-origin:0 0}
+#filme>*{position:absolute}
+.l{display:block;overflow:hidden;padding:.04em .06em .16em;margin:-.04em -.06em -.16em}
+.l i{display:block;font-style:normal}
+/* a faixa das legendas fica livre: o aparelho some no fundo antes dela */
+#c{-webkit-mask:linear-gradient(transparent var(--faixa),#000 calc(var(--faixa) + 120px));mask:linear-gradient(transparent var(--faixa),#000 calc(var(--faixa) + 120px));inset:0;width:1080px;height:1920px}
+#base,#novo{inset:0}
+/* o texto inverte sozinho: claro no preto, preto no claro, até no meio da troca */
+#filme{isolation:isolate}
+.cap,#relogio{mix-blend-mode:difference}
+#relogio2{left:74px;top:286px;font-size:322px;line-height:.9;letter-spacing:-.06em;color:#0b0b0b;transform:scale(.19);transform-origin:0 0;font-variant-numeric:tabular-nums}
+.cap{left:72px;width:936px;font-size:112px;line-height:1.02;letter-spacing:-.04em;font-weight:900}
+.topo{top:372px;font-size:104px}
+#t1{top:850px}
+#t7{font-size:94px}
+.fundo{left:66px;top:352px;color:#0b0b0b;font-size:198px;line-height:.94;letter-spacing:-.055em;font-weight:900}
+#relogio{left:60px;top:490px;font-size:322px;line-height:.9;letter-spacing:-.06em;display:flex;transform-origin:0 0;font-variant-numeric:tabular-nums}
+#laranja{width:100px;height:100px;border-radius:50%;background:#ff5400;left:-50px;top:-50px}
+#marcado{left:62px;top:640px;width:960px;color:#0b0b0b;font-size:222px;letter-spacing:-.055em;line-height:1}
+#marcado small{font:500 44px/1.2 Satoshi;letter-spacing:-.01em;margin-top:44px}
+#nota{left:74px;top:604px;font:500 27px/1.2 JB;color:#a3a3a3}
+#fim{color:#0b0b0b;left:72px;top:380px;width:940px}
+#fim h1{font-size:158px;line-height:.98;letter-spacing:-.05em}
+#fim p{margin-top:64px;width:max-content;padding:0}
+#cta{background:#0b0b0b;color:#ededed;font-size:60px;letter-spacing:-.03em;padding:34px 46px 38px;border-radius:999px}
+#ass{margin-top:64px;font-size:46px;letter-spacing:-.02em}
+#ass span{display:block;font:500 29px/1.3 JB;letter-spacing:0;color:#5c5c5c;margin-top:10px}
