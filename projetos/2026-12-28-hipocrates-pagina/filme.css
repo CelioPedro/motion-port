@@ -1,0 +1,4 @@
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050505;transform-origin:0 0}
+#filme .luz.a{top:0}#filme .luz.b{top:960px}
+#folha{left:0;top:0}#pagina canvas{position:absolute}
+.pedaco{position:absolute;overflow:hidden}.pedaco>*{position:absolute}
