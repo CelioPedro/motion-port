@@ -5,6 +5,7 @@ node_modules/
 *.webm
 *.wav
 *.mp3
+*.ogg
 *.glb
 quadros/
 render/
