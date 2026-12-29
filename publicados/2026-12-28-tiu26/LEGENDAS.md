@@ -16,5 +16,7 @@ Quer um assim no seu negócio? Me chama no WhatsApp.
 
 No TIU 26, o site recebe, o app agenda e a equipe encontra tudo pronto de manhã. Projeto conceito de pet shop e clínica veterinária, do design ao código.
 
+Quer um assim no seu negócio? Me chama no WhatsApp pelo site: celiopedro.is-a.dev
+
 ## Créditos (incluir no fim da legenda, nas duas)
 Projeto conceito, mensagens simuladas. Modelos 3D (CC BY 4.0, telas alteradas): "macbook pro M3 16 inch 2024", de jackbaeten, e "Apple iPhone 15 Pro Black", de polyman Studio, no Sketchfab.
