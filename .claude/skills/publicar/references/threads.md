@@ -3,7 +3,7 @@
 Pesquisado em 29/12/2026. A rede muda: refazer a pesquisa se fizer mais de três meses.
 
 ## Conta
-A conta principal é `@pc.contra`, nas duas redes, desde 29/12/2026. O `@pc.contract` ficou de reserva e não tem Threads. O navegador pode estar logado em qualquer uma: conferir o nome no perfil antes de publicar.
+O Threads fica no `@pc.contra`, que no Instagram é a conta reserva e aponta na bio para a principal, `@pc.contract` (sem Threads). O navegador pode estar logado em qualquer uma: conferir o nome no perfil antes de publicar.
 
 ## O que se sabe
 **Dito pela Meta**
