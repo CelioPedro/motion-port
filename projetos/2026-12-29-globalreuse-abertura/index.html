@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Global Reuse · carrossel de abertura</title><link rel="stylesheet" href="./carrossel.css">
+<div id="faixa"><img class="fundo" src="./telas/faixa.jpg">
+ <section style="left:0"><h1>Seu serviço é bom.<br>Seu site explica?</h1></section>
+ <section style="left:1080px"><h1>O cliente chega<br>com dúvida e sai<br>sem perguntar.</h1></section>
+ <section style="left:2160px"><h1>Na Global Reuse,<br>cada dúvida tem<br>o seu lugar.</h1></section>
+ <section style="left:3240px"><h1>O cliente vê cada<br>etapa do serviço<br>no celular.</h1><div class="cel"><img src="./telas/celular.png"></div></section>
+ <section style="left:4320px"><h1>E pede a avaliação<br>ali mesmo.</h1><div class="painel"><img src="./telas/formulario.png"></div></section>
+ <section style="left:5400px"><h1>Quer um site<br>que explique<br>o seu serviço?</h1><p class="chama">Me chama no WhatsApp pelo meu site.</p><div class="bot">celiopedro.is-a.dev<svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div><p class="nota">Protótipo, com dados de demonstração</p></section>
+</div><script type="module">
+await Promise.all(["900 40px Satoshi", "500 16px Satoshi", '500 10px "JetBrains Mono"'].map((f) => document.fonts.load(f)));
+await Promise.all([...document.images].map((i) => i.decode().catch(() => console.error("sem", i.src)))); window.pronto = true;
+</script></html>
