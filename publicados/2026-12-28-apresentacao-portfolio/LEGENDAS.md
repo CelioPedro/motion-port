@@ -3,7 +3,7 @@
 ## Post (`portfolio-completa.mp4`, 25 s)
 Digita aí: celiopedro.is-a.dev
 
-Esse é o meu portfólio, no computador e no celular. Eu crio sites, sistemas e apps, do design ao código.
+Esse é o meu portfólio, no computador e no celular. Eu desenvolvo sistemas web e nativos, com foco na experiência e na interface do usuário.
 
 No vídeo aparecem dois projetos: Hipócrates, triagem de saúde com IA (MVP), e Global Reuse, compra e reciclagem (protótipo).
 

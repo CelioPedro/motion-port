@@ -7,7 +7,7 @@ Quem chega ao seu site decide rápido se fica ou se sai.
 
 Por isso cada parte de uma página precisa ter uma função: dizer quem você é, mostrar o que você faz, dar um motivo para confiar e deixar o contato a um toque.
 
-Essa é a minha, do começo ao fim. Eu crio sites, sistemas e apps, do design ao código.
+Essa é a minha, do começo ao fim. Eu cuido da experiência, da interface e do desenvolvimento, na web e no nativo.
 
 Quer uma página assim para o seu negócio? Me chama no WhatsApp pelo site: celiopedro.is-a.dev
 
