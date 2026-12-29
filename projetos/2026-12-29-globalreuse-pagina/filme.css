@@ -1,0 +1,7 @@
+*{margin:0;box-sizing:border-box}body{background:#050505;overflow:hidden}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#1f9d55;transform-origin:0 0}
+#fundo{position:absolute;left:50%;top:50%;width:1900px;height:1900px;margin:-950px;opacity:.16}#fundo svg{width:100%;height:100%;display:block}
+#folha{position:absolute;left:0;top:0;width:1440px;transform-origin:0 0}#pagina{position:relative;width:1440px;height:4860px}
+#pagina *{position:absolute}.secao{left:0;width:1440px;overflow:hidden}.vao{overflow:hidden}
+#sombra{position:absolute;inset:0;box-shadow:0 110px 240px rgba(0,30,12,.5)}
+.degrade{inset:0;background:linear-gradient(90deg,rgba(5,5,5,.82) 0%,rgba(5,5,5,.45) 30%,rgba(5,5,5,0) 48%),linear-gradient(0deg,rgba(5,5,5,.55),rgba(5,5,5,0) 22%)}
