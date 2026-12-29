@@ -1,0 +1,33 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{background:#050505;overflow:hidden}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050505;color:#ededed;font-family:Satoshi;font-weight:900;transform-origin:0 0;isolation:isolate}
+#filme>*{position:absolute}
+canvas{inset:0;width:1080px;height:1920px}
+.l{display:block;overflow:hidden;padding:.04em .06em .16em;margin:-.04em -.06em -.16em}
+.l i{display:block;font-style:normal}
+#pergunta{left:72px;top:330px;width:940px;font-size:150px;line-height:.98;letter-spacing:-.05em}
+/* sombra atrás das palavras, para lerem por cima do mundo */
+#visse,#oito,#site,#pede,#fim{visibility:hidden}
+#sombra{inset:0 0 auto;height:1000px;background:linear-gradient(#050505 22%,rgba(5,5,5,.72) 52%,transparent)}
+#faixas{inset:0}
+.faixa{position:absolute;left:-210px;width:1500px;height:262px;display:flex;align-items:center;white-space:nowrap;overflow:hidden;font-size:126px;letter-spacing:-.04em}
+.faixa span{display:block;padding-left:40px}
+.faixa.clara{background:#f3f3f3;color:#0b0b0b}.faixa.escura{background:#141414;color:#ededed}.faixa.verde{background:#1f9d55;color:#fff}
+.cap{left:72px;top:340px;width:960px;font-size:150px;line-height:1;letter-spacing:-.05em}
+#oito{font-size:138px}#site{top:300px;font-size:176px}#pede{top:326px;font-size:98px;white-space:nowrap}
+#passos{left:72px;top:290px;width:936px;display:flex;gap:12px;font:500 28px/1 JB;color:#a3a3a3}
+#passos div{flex:1}#passos u{display:block;height:4px;background:rgba(237,237,237,.22);margin-bottom:16px;position:relative}
+#passos s{position:absolute;inset:0;background:#1f9d55;transform-origin:0 0}
+#palavras{inset:0}
+#palavras h1{position:absolute;left:72px;top:366px;width:1000px;font-size:196px;line-height:.94;letter-spacing:-.055em;will-change:transform}
+#palavras h1.longa{font-size:150px}
+#nota{left:76px;top:456px;font:500 27px/1.2 JB;color:#a3a3a3}
+#fim{left:72px;top:330px;width:960px}
+#fim h1{font-size:146px;line-height:.98;letter-spacing:-.05em}
+#fim p{margin-top:58px;width:max-content;padding:0}
+#cta{background:#ededed;color:#0b0b0b;font-size:60px;letter-spacing:-.03em;padding:34px 46px 38px;border-radius:999px}
+#ass{margin-top:52px;font-size:46px;letter-spacing:-.02em}
+#ass span{display:block;font:500 29px/1.3 JB;letter-spacing:0;color:#a3a3a3;margin-top:10px}
