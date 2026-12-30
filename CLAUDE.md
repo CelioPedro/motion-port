@@ -7,6 +7,9 @@ Vídeos de motion para as redes do Célio Pedro (desenvolvedor e designer UI/UX)
 - Satoshi (títulos em Black) e JetBrains Mono (rótulos pequenos). Arquivos em `marca/`.
 - Curva de movimento: `cubic-bezier(0.16, 1, 0.3, 1)`.
 
+## Método
+Peça nova segue a skill `conteudo`: pauta, gancho, roteiro e voz, prévia com som, final, resultado. Texto: `copy`. Postagem: `publicar`.
+
 ## Regras
 - Falar com dono de negócio, em português do Brasil: primeiro a dor, depois o projeto resolvendo.
 - Só telas reais do projeto, nunca redesenhadas. Não inventar números, clientes ou depoimentos; protótipo é apresentado como protótipo.

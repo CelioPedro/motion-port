@@ -13,7 +13,8 @@ O objetivo é um só: conversa no WhatsApp com dono de negócio. O perfil é a v
 | Peça pronta, capa e legenda | `publicados/<data>-<nome>/`, texto em `LEGENDAS.md` |
 | Ideia, dor e público de cada peça | `projetos/<data>-<nome>/ROTEIRO.md` |
 | Posts do Threads e o registro deles | `publicados/threads/<data>-<lote>.md` |
-| Pautas soltas | `ideias/` |
+| Pautas e ganchos já usados | `ideias/PAUTAS.md` (skill `conteudo`) |
+| Números de cada peça | `publicados/RESULTADOS.md` |
 | O que o Célio já aprovou ou recusou | memória `motion-portfolio` |
 
 Os `.mp4` não vão para o git: a cópia do computador é a única. Nunca apagar. Vídeo novo é feito na outra seção; aqui se publica.
@@ -25,7 +26,7 @@ Os `.mp4` não vão para o git: a cópia do computador é a única. Nunca apagar
 4. **Aprovar.** Mostrar ao Célio o texto exato, a mídia e a conta. Publicar só o que ele aprovou, sem mudar palavra depois.
 5. **Publicar** pelo navegador integrado. O login é sempre dele.
 6. **Verificar** abrindo o post no perfil: texto inteiro, mídia certa, capa certa.
-7. **Registrar** data e link no arquivo do lote. Se algo não subiu, registrar também.
+7. **Registrar** data e link no arquivo do lote. Se algo não subiu, registrar também. Abrir a linha da peça em `publicados/RESULTADOS.md` e o gancho em `ideias/PAUTAS.md`.
 
 ## Regras que valem nas duas redes
 - Protótipo é apresentado como protótipo. Nada de cliente, número ou depoimento inventado.
