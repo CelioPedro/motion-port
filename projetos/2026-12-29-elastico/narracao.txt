@@ -1,0 +1,3 @@
+Você ficou oito segundos esperando arrebentar. E ainda está aqui. Isso é atenção. E no seu site, ela arrebenta rápido! O cliente não entende o que você faz... não acha o que procura... e não sabe onde chamar. Aqui, ele entende, acha, e chama! Quer um assim?
+
+Voz e direção: as de `templates/narracao.md`.

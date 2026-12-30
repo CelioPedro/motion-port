@@ -1,0 +1,17 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#050505;-webkit-font-smoothing:antialiased}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050505;color:#ededed}#c{position:absolute;inset:0;width:1080px;height:1920px}
+.t{position:absolute;left:0;width:1080px;top:400px;text-align:center;font:500 68px/1.12 Satoshi;letter-spacing:-.03em;white-space:nowrap;opacity:0}.t>*{display:block}.t b{font:900 158px/1.12 Satoshi;letter-spacing:-.055em}.t b.m{font-size:112px;line-height:1.08}
+.t.v{color:#050505;top:272px}.t.v b{font-size:148px;height:150px;position:relative}.t.v b i{position:absolute;inset:0;font-style:normal}
+.nota{position:absolute;left:0;width:1080px;top:528px;text-align:center;font:500 22px/1 "JetBrains Mono";color:#050505;opacity:0}
+#rel{position:absolute;padding:.42em .7em;border-radius:1em;font:500 40px/1 "JetBrains Mono";white-space:nowrap;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.34em}#rel i{width:.36em;height:.36em;border-radius:50%;background:var(--cor)}
+#ate{position:absolute;left:0;width:1080px;top:1268px;text-align:center;font:500 40px/1 Satoshi;color:#a3a3a3;opacity:0}
+.carta{position:absolute;left:80px;width:920px;height:158px;border-radius:36px;background:#141414;border:2px solid #262626;display:flex;align-items:center;gap:36px;padding:0 44px;font:900 56px/1 Satoshi;letter-spacing:-.035em;white-space:nowrap;opacity:0}.carta em{font:500 56px/1 Satoshi;color:#a3a3a3;font-style:normal;margin-right:.22em}
+.carta svg{flex:none;width:64px;height:64px;fill:none;stroke:#ededed;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#risco{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}#risco path{fill:none;stroke:var(--cor);stroke-linecap:round}
+#barras div{position:absolute;left:0;width:1080px;background:var(--cor)}
+#bt{position:absolute;left:0;width:1080px;text-align:center;font:900 62px/1 Satoshi;letter-spacing:-.03em;color:#050505;opacity:0}
+#site{position:absolute;left:0;width:1080px;top:1152px;text-align:center;font:500 34px/1 "JetBrains Mono";color:#ededed;opacity:0}
+#seta{position:absolute;left:0;top:0;width:150px;height:190px;overflow:visible;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
