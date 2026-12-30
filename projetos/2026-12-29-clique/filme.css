@@ -1,0 +1,10 @@
+@font-face{font-family:Satoshi;font-weight:900;src:url(/marca/fontes/Satoshi-Black.woff2)}
+@font-face{font-family:Satoshi;font-weight:500;src:url(/marca/fontes/Satoshi-Medium.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#050505;-webkit-font-smoothing:antialiased}
+#filme{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050505;color:#ededed}#c{position:absolute;inset:0;width:1080px;height:1920px}
+.t{position:absolute;left:80px;top:280px;font:500 62px/1.1 Satoshi;letter-spacing:-.03em;white-space:nowrap;opacity:0}.t b{display:block;font:900 132px/1 Satoshi;letter-spacing:-.05em}.t span{display:inline-block}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(/marca/fontes/jetbrains-mono-latin-500-normal.woff2)}
+.t b.m{font-size:98px;letter-spacing:-.05em;line-height:1.05}.t.baixo{top:960px}.t.chama{top:1080px}.t.chama span{display:block}
+.t.nota{top:492px;font:500 22px/1 "JetBrains Mono";letter-spacing:0;color:#a3a3a3}
+.t.aviso{left:80px;top:400px;width:920px;display:flex;gap:34px;align-items:center;padding:40px 44px;border-radius:44px;background:#f4f4f4;color:#0a0a0a;white-space:normal;letter-spacing:-.02em}
+.aviso .ic{flex:none;width:112px;height:112px;border-radius:28px;background:#1f9d55;display:grid;place-items:center}.aviso svg{width:60px;height:60px;fill:#fff}.aviso small{display:flex;justify-content:space-between;font:500 32px/1 Satoshi;color:#6b6b6b;margin-bottom:16px}.aviso small i{font-style:normal}.aviso div:last-child{flex:1}.aviso p{font:900 50px/1.08 Satoshi;letter-spacing:-.035em}
